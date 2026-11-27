@@ -113,6 +113,8 @@ variable "ingress_rules" {
   ]
 }
 
+# Defines an input variable for the S3 bucket name.
+# This value is referenced in main.tf using var.bucket_name.
 variable "bucket_name" {
   default = "dev-demo-bucket-909098"
 }
