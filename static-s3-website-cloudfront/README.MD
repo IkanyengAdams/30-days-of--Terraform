@@ -1,5 +1,7 @@
 # AWS Static Website Hosting with Amazon S3, CloudFront & Terraform
 
+![Architecture](static-s3-website-cloudfront/images/architecture.png)
+
 ## Project Overview
 
 This project demonstrates how to deploy and host a static website on AWS using **Terraform (Infrastructure as Code)**.
