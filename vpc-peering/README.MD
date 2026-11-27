@@ -1,6 +1,6 @@
 # AWS Multi-Region VPC Peering with Terraform
 
-![Architecture](architecture/images/architecture.png)
+![Architecture](images/architecture.png)
 
 ## Project Overview
 
