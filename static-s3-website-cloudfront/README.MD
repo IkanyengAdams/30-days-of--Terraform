@@ -1,6 +1,6 @@
 # AWS Static Website Hosting with Amazon S3, CloudFront & Terraform
 
-![Architecture](static-s3-website-cloudfront/images/architecture.png)
+![Architecture](images/architecture.png)
 
 ## Project Overview
 
